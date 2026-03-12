@@ -13,3 +13,4 @@ class OnboardingApp extends StatelessWidget {
     );
   }
 }
+
